@@ -6,7 +6,8 @@
     1. Click `Advanced system settings`.
     2. Go to `Environment variables`.
     3. Search `Path` in system variable.
-    4. Click `edit`. In variable value, give a semicolon ( ; ) at the end and then paste the address of the bin folder that was copied earlier. Confirm it by clicking OK.
+    4. Click `edit`. In `variable value`, give a `;` at the end and then paste the address of the `bin` folder that was copied earlier. Confirm it by clicking OK.
+4. **Test it.** Write a program a compile it.
 
 ## On macOS
 

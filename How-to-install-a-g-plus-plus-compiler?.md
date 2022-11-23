@@ -7,4 +7,4 @@
     2. Go to `Environment variables`.
     3. Search `Path` in system variable.
     4. Click `edit`. In `variable value`, give a `;` at the end and then paste the address of the `bin` folder that was copied earlier. Confirm it by clicking OK.
-4. **Test it.** Write a program a compile it.
+4. **Test it.** Write a program a compile it *or* type `g++ -v` in cmd to check the g++ version.
